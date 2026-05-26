@@ -5,3 +5,13 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/why', function () {
+    return view('why');
+});
+Route::get('/news', function () {
+    return view('news');
+});
+Route::get('/lol', function () {
+    return view('lol');
+});
