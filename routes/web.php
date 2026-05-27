@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ToDoController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -15,3 +16,6 @@ Route::get('/news', function () {
 Route::get('/lol', function () {
     return view('lol');
 });
+Route::get('/todos',
+ [ToDoController::class, 'index']
+ );
