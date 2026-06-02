@@ -11,4 +11,8 @@ class DiariesController extends Controller
         $diaries = Diary::all();
         return view("diaries.index", compact("diaries"));
     }
+    public function show(Diary $diaries) {
+        return view("diaries.show", compact("diaries"));
+
+    }
 }

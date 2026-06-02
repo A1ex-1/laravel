@@ -12,9 +12,12 @@ class ToDoController extends Controller
         return view("todos.index", compact("todos"));
     }
     public function show(ToDo $todo) {
-        
         return view("todos.show", compact("todo"));
 
     }
+    public function create() {
+        return view("todos.create", compact("todo"));
+
+    }
          
-} 
+}   

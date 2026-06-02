@@ -26,4 +26,9 @@ Route::get('/diaries',
 Route::get('/todos/{todo}',
  [ToDoController::class, 'show']
  );
-
+ Route::get('/diaries/{diaries}',
+ [DiariesController::class, 'show']
+ );
+Route::post('/todos', 
+[ToDoController::class, 'store']
+);
