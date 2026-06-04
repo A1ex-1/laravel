@@ -23,12 +23,25 @@ Route::get('/todos',
 Route::get('/diaries',
  [DiariesController::class, 'index']
  );
+ Route::post('/todos', 
+[ToDoController::class, 'store']
+);
+Route::get('/todos/create', 
+[ToDoController::class, 'create']
+);
+ Route::post('/diaries', 
+[DiariesController::class, 'store']
+);
+Route::get('/diaries/create', 
+[DiariesController::class, 'create']
+);
 Route::get('/todos/{todo}',
  [ToDoController::class, 'show']
  );
  Route::get('/diaries/{diaries}',
  [DiariesController::class, 'show']
  );
-Route::post('/todos', 
-[ToDoController::class, 'store']
-);
+ Route::get('/todos/{todo}/edit',
+ [ToDoController::class, 'edit']
+ );
+

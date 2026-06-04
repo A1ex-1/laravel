@@ -16,7 +16,22 @@ class ToDoController extends Controller
 
     }
     public function create() {
-        return view("todos.create", compact("todo"));
+        return view("todos.create");
+    }
+     public function store(Request $request) {
+        $validated = $request->validate([
+        "content" => ["required", "max:255"]
+        ]);
+        ToDo::create([
+            "content" => $request->content,
+            "completed" => false
+        ]);
+        
+        return redirect("/todos");
+
+    }
+     public function edit(ToDo $todo) {
+        return view("todos.edit", compact("todo"));
 
     }
          

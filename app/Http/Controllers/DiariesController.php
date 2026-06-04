@@ -15,4 +15,22 @@ class DiariesController extends Controller
         return view("diaries.show", compact("diaries"));
 
     }
+    public function create() {
+        return view("diaries.create");
+    }
+     public function store(Request $request) {
+        $validated = $request->validate([
+            "title"=> ["required", "max:50"],
+            "body" => ["required", "max:255"],
+            "dates" => ["required", "date"]
+        ]);
+        Diary::create([
+            "title" => $request->title,
+            "body" => $request->body,
+            "dates" => $request->dates,
+        ]);
+        
+        return redirect("/diaries");
+
+    }
 }

@@ -1,12 +1,14 @@
 <header>
 <nav>
     <ul>
-        <button><a href="/lol">lol</button>
-        <button><a href="/">welcome</button>
-        <button><a href="/why">why</button>
-        <button><a href="/news">news</button>
-        <button><a href="/diaries">diaries</button>
-        <button><a href="/todos">todos</button>
+        <button><a href="/lol">lol</a></button>
+        <button><a href="/">welcome</a></button>
+        <button><a href="/why">why</a></button>
+        <button><a href="/news">news</a></button>
+        <button><a href="/diaries">diaries</a></button>
+        <button><a href="/todos">todos</a></button>
+        <button><a href="/todos/create">create</a></button>
+        
     </ul>
 </nav>
 </header>
