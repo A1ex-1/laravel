@@ -33,4 +33,14 @@ class DiariesController extends Controller
         return redirect("/diaries");
 
     }
+    public function update(Request $request, Diary $diaries){
+        $validated = $request->validate([
+            "title"=> ["required", "max:50"],
+            "body" => ["required", "max:255"]
+        ]);
+        $diaries->title = $validated["title"];
+        $diaries->body = $validated["body"];
+        $diaries->save();
+        return redirect("/diaries/");
+    }
 }

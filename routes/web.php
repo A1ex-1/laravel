@@ -44,4 +44,7 @@ Route::get('/todos/{todo}',
  Route::get('/todos/{todo}/edit',
  [ToDoController::class, 'edit']
  );
+ Route::put('/todos/{todo}',
+ [ToDoController::class, 'update']
+ );
 
